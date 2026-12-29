@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Próbka opisu technicznego B2B — Zawór kulowy 1/2&quot;</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #171a21;
+      --text: #e6e8ec;
+      --muted: #9aa2b1;
+      --line: #2a2f3a;
+      --accent: #d97706;
+      --warn: #b91c1c;
+      --ok: #15803d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-bottom: 8px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 24px;
+      line-height: 1.25;
+    }
+    .lead {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+    @media (max-width: 780px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+    .box {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 20px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 4px;
+      margin-bottom: 12px;
+      color: #fff;
+    }
+    .badge-before { background: var(--warn); }
+    .badge-after { background: var(--ok); }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      line-height: 1.3;
+    }
+    h3 {
+      margin: 16px 0 6px;
+      font-size: 14px;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: .03em;
+    }
+    ul {
+      margin: 6px 0 0;
+      padding-left: 18px;
+    }
+    li { margin-bottom: 5px; }
+    .note {
+      margin-top: 14px;
+      padding: 12px;
+      border-left: 3px solid var(--accent);
+      background: rgba(217, 119, 6, .08);
+      font-size: 14px;
+    }
+    .placeholder {
+      color: #fbbf24;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+    }
+    .pricing {
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+    }
+    .pricing-head {
+      margin-bottom: 16px;
+    }
+    .pricing-head h2 {
+      margin: 0 0 4px;
+      font-size: 20px;
+    }
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    @media (max-width: 780px) {
+      .pricing-grid { grid-template-columns: 1fr; }
+    }
+    .price-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .price-card.featured {
+      border-color: var(--accent);
+    }
+    .price-name {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .price-card.featured .price-name {
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .price-val {
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .price-val span {
+      font-size: 13px;
+      font-weight: 400;
+      color: var(--muted);
+    }
+    .price-card ul {
+      margin-bottom: 12px;
+      font-size: 14px;
+    }
+    .price-foot {
+      font-size: 13px;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      padding-top: 10px;
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="tag">Próbka B2B • Armatura i instalacje</div>
+      <h1>Porównanie karty produktowej: katalog vs. opis techniczny</h1>
+      <p class="lead">Cel: mniej pytań przed zakupem, mniej zwrotów po montażu i wyraźniejsze parametry dla instalatora oraz klienta końcowego.</p>
+    </header>
+
+    <main class="grid">
+      <section class="box">
+        <span class="badge badge-before">PRZED — Katalog</span>
+        <h2>Zawór kulowy 1/2&quot; GW/GZ rączka czerwona</h2>
+        <p>Wysokiej jakości zawór kulowy wykonany z mosiądzu. Przeznaczony do instalacji wodnych. Posiada wygodną stalową rączkę w kolorze czerwonym. Trwały i odporny na korozję. Łatwy montaż. Idealny do domu i przemysłu.</p>
+        <ul>
+          <li>Średnica: 1/2&quot;</li>
+          <li>Gwint: GW/GZ</li>
+          <li>Materiał: mosiądz</li>
+          <li>Kolor rączki: czerwony</li>
+        </ul>
+        <div class="note">
+          <strong>Koszt dla sklepu:</strong> brak norm, brak informacji o atestach i brak ostrzeżeń montażowych = powtarzalne pytania i reklamacje.
+        </div>
+      </section>
+
+      <section class="box">
+        <span class="badge badge-after">PO — Opis techniczny B2B</span>
+        <h2>Zawór kulowy przelotowy 1/2&quot; GW/GZ (dźwignia czerwona) — woda i CO</h2>
+        <p>Mosiężny zawór kulowy do odcinania obiegu w instalacjach wody zimnej, ciepłej oraz centralnego ogrzewania (obrót o 90°).</p>
+
+        <h3>Parametry montażowe</h3>
+        <ul>
+          <li><strong>Gwinty:</strong> 1/2&quot; GW × 1/2&quot; GZ (gwint rurowy walcowy — dopasowanie do standardowych kształtek).</li>
+          <li><strong>Przelot:</strong> pełny (brak dławienia przepływu na podejściu).</li>
+          <li><strong>Ciśnienie i temp.:</strong> do <span class="placeholder">[PN z karty]</span>, maks. <span class="placeholder">[°C z karty]</span>.</li>
+          <li><strong>Dopuszczenie:</strong> atest PZH do wody pitnej <span class="placeholder">[potwierdzić u producenta]</span>.</li>
+          <li><strong>Dźwignia:</strong> stalowa — wymaga wolnego miejsca na obrót.</li>
+        </ul>
+
+        <h3>Wskazówka montażowa</h3>
+        <p>Przy dokręcaniu chwytaj kluczem sześcian po stronie gwintu, który właśnie wkręcasz. Unikaj skręcania przez korpus lub dźwignię.</p>
+
+        <div class="note">
+          <strong>Zawartość zestawu:</strong> 1× zawór kulowy 1/2&quot; GW/GZ. Uszczelniacz, taśma PTFE i śrubunek nie wchodzą w skład zestawu.
+        </div>
+      </section>
+    </main>
+
+    <section class="pricing">
+      <div class="pricing-head">
+        <h2>Pakiety startowe (bez abonamentów)</h2>
+        <p class="lead">Stawki orientacyjne — dobierane na podstawie złożoności asortymentu i dostępności kart producenta.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <article class="price-card">
+          <div>
+            <div class="price-name">1. Test</div>
+            <div class="price-val">150 zł <span>/ 3 oferty</span></div>
+            <ul>
+              <li>Przepisanie 3 wybranych kart produktowych</li>
+              <li>Uzupełnienie gwintów, kompatybilności i kompletacji</li>
+              <li>Ostrzeżenia montażowe pod mniejszą liczbę zwrotów</li>
+            </ul>
+          </div>
+          <div class="price-foot">Najbezpieczniejszy sposób, żeby sprawdzić styl i efekt.</div>
+        </article>
+
+        <article class="price-card featured">
+          <div>
+            <div class="price-name">2. Pakiet 10 ofert</div>
+            <div class="price-val">550–700 zł <span>/ 10 kart</span></div>
+            <ul>
+              <li>Spójny szablon opisu pod Allegro lub sklep www</li>
+              <li>Wyróżnienie kluczowych parametrów montażowych</li>
+              <li>1 runda poprawek technicznych w cenie</li>
+            </ul>
+          </div>
+          <div class="price-foot">Optymalny na bestsellery lub oferty z największą liczbą pytań.</div>
+        </article>
+
+        <article class="price-card">
+          <div>
+            <div class="price-name">3. Kategoria</div>
+            <div class="price-val">Wycena <span>/ od 25 kart</span></div>
+            <ul>
+              <li>Przebudowa całej kategorii (np. zawory, złączki, baterie)</li>
+              <li>Ujednolicenie nazewnictwa i parametrów w ofertach</li>
+              <li>Wsparcie mailowe przy wdrażaniu zmian</li>
+            </ul>
+          </div>
+          <div class="price-foot">Rozliczenie etapami (zaliczka / po oddaniu transzy).</div>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <div>Opracowanie techniczne: <strong style="color: var(--text);">[Twój podpis / marka]</strong></div>
+      <div>Kontakt: <span class="placeholder">[adres@domena.pl]</span></div>
+    </footer>
+  </div>
+</body>
+</html>
